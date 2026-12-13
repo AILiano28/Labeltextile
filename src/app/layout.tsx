@@ -5,6 +5,7 @@ import Script from "next/script";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import FacebookTracker from "@/components/FacebookTracker";
+import { IMAGE_FALLBACK_SCRIPT } from "@/lib/imageFallback";
 
 import "./globals.css";
 import "swiper/css";
@@ -42,6 +43,7 @@ export default function RootLayout({
       className={`${poppins.variable} h-full antialiased`}
     >
       <head>
+        <script dangerouslySetInnerHTML={{ __html: IMAGE_FALLBACK_SCRIPT }} />
         <link rel="preconnect" href="https://back.testwebapp.space" />
         <link rel="dns-prefetch" href="https://back.testwebapp.space" />
       </head>
